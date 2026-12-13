@@ -1,0 +1,20 @@
+#atlas .caption em i{-webkit-mask-image:repeating-linear-gradient(90deg,#000 0 calc(12.5% - 2px),transparent calc(12.5% - 2px) 12.5%)}
+#atlas input{touch-action:auto;-webkit-user-select:text;user-select:text}
+@media (max-width:590px) and (orientation:portrait) {
+  #atlas .cluster.mapTools {width:100%;justify-content:space-between;gap:6px}
+  #atlas .mapTools .loz {padding:8px 11px;font-size:14px}
+  #atlas .caption {padding:7px 5px 8px}
+  #atlas .caption em i {width:37px}
+  #atlas .caption span {font-size:12px}
+}
+#atlas{background:linear-gradient(#74dfff38,#bceffe47 55%,#037a7582),var(--wall) center/cover;background-color:#7adef2;isolation:auto}
+#atlas:before{display:none}
+#atlas button:hover{transform:none}
+
+@media (max-height:500px) and (orientation:landscape){
+  #atlas .rankSetup {width:min(100%,690px)}
+  #atlas .rankSetup article{padding:12px 16px}
+  #atlas .boardFoot {margin-top:12px}
+  #atlas .boardNote {font-size:14px;margin:6px 0}
+  #atlas .nameField input {padding:8px 12px;font-size:18px}
+}

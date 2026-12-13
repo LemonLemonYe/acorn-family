@@ -1,0 +1,19 @@
+{
+  "name": "acorn-family",
+  "version": "1.2.1",
+  "private": true,
+  "description": "橡果一家 · 云游八境",
+  "engines": { "node": ">=22.12.0" },
+  "scripts": {
+    "build": "node scripts/build.cjs",
+    "test": "npm run build && node tests/play.cjs",
+    "android": "npm run build && bash android/build.sh"
+  },
+  "dependencies": {
+    "pngjs": "7.0.0",
+    "sharp": "0.35.6"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}

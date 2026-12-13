@@ -1,0 +1,13 @@
+<resources>
+   <string name="app_name">橡果一家</string>
+   <color name="forest">#0B574D</color>
+   <color name="sky">#44C9F2</color>
+   <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+       <item name="android:windowBackground">@color/sky</item>
+       <item name="android:windowNoTitle">true</item>
+       <item name="android:windowActionModeOverlay">true</item>
+       <item name="android:colorAccent">#008C79</item>
+       <item name="android:navigationBarColor">@color/sky</item>
+       <item name="android:statusBarColor">@color/sky</item>
+   </style>
+</resources>

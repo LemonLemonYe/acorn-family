@@ -1,0 +1,34 @@
+# Rebuildable outputs
+/node_modules/
+/dist/
+/.cache/
+/android/build/
+/android/runtime/
+/test-results/
+/playwright-report/
+# Keep builds, credentials and machine configuration local
+*.apk
+*.aab
+*.apks
+*.idsig
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.key
+*.pem
+*.mobileprovision
+**/signing/
+**/secrets/
+**/secret
+local.properties
+env.sh
+.env
+.env.*
+.npmrc
+*.log
+*.zip
+*.mp4
+.DS_Store
+._*
+Thumbs.db
